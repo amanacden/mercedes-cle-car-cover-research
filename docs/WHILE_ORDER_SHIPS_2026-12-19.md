@@ -29,3 +29,28 @@ At $27/day Newport West is **$54 for 2 days**, **$81 for 3 full days**, **$135 f
 - Saving money: avoid buying second cover or unnecessary anti-scratch sprays for such a short gap.
 
 **No garage booked, no external monitoring scheduled, no order status accessed.**
+
+## Revised: temporary purchase + return option (2026-12-19)
+
+User reports memberships at **Costco, Walmart, Target, Amazon**, and wants a 3–5 business-day temporary cover that can be returned if it fails to satisfy after use. This was omitted from original plan. **Never assume a standard return window allows used-outdoors returns.** Ask seller specifically whether clean installed outdoor use for several days is eligible for a full refund. Do not promise zero cost where actual usage may trigger condition deductions.
+
+| Retailer | Return rules retrieved | Is it practical in the delivery gap? |
+|---|---|---|
+| Costco | Risk-free satisfaction guarantee for most merchandise; custom-to-spec products can have exceptions. [Costco warehouse returns](https://costco--tst2.custhelp.com/app/answers/detail/a_id/712/~/how-can-i-return-an-item-purchased-in-a-costco-warehouse%3F) | **No currently suitable immediate Costco candidate**: Coverking Hybrid is [online-only, estimated 10–15 business days](https://www.costco.com/p/-/100505096). Ask about any in-warehouse generic stock and eligibility, don't assume custom items returnable. |
+| Walmart | 90 days for most Walmart-sold items, holiday through **Jan 31 2027**; most Marketplace seller items only 30 days with own restrictions. [Official Walmart](https://www.walmart.com/help/article/walmart-standard-return-policy/adc0dfb692954e67a4de206fb8d9e03a) | Best **in-store pickup** attempt if variant fits. Use app filter Pickup Today and **Sold by Walmart**, not third-party shipped items unless their use-return terms are specifically approved. |
+| Amazon | Most returns within 30 days, holiday through **Jan 31 2027**; must be original/unused condition. Used-condition fees up to **50%**. [Policy](https://digprjsurvey.amazon.com/csad/help/node/GKM69DUUYKQWKWX7), [refund rules](https://digprjsurvey.amazon.com/csad/help/node/GKQNFKFK5CF3C54B) | Prime same/next-day works logistically, but use-to-return is **not guaranteed full refund** and creates loss risk. |
+| Target | Target-sold most **unopened/new** items 90 days; **opened items may be denied**; Target Plus partners generally 30 days. [Policy](https://www.target.com/help/articles/returns-exchanges/returns). Extra 30 days with qualifying Circle membership/card doesn't override condition rules. | Pickup possible if local store item. Target online third-party car covers may ship late; confirm physical pickup and used-return explicitly. |
+
+### Specific temporary cover candidates — as of Dec 19
+
+- [Target Costway 200 × 78 × 70 inch](https://www.target.com/p/-/A-1007164543) **$34.99** shown in stock online; soft cotton-lined, waterproof. **Not confirmed available for same-day pickup**. Oversized vs CLE about 191 × 73.3 × 56 inches, so flapping and mirror rub risk; reject if loose/unsecured.
+- [Walmart iCarCover Premium 10-layer 190–199 inch](https://www.walmart.com/ip/388504970) **$70.97** shown available from marketplace seller, not necessarily store pickup; verify width, under-car buckles, fabric roof and arrival date.
+- [Walmart Pecham 192 × 71 × 59 sedan](https://www.walmart.com/ip/259443051) **$23.39**: advertised three buckles and all-weather, but **71-inch width smaller than ~73.3-inch CLE body**; **do not install this size on the CLE**.
+- [Walmart Costway 193 × 72 × 58.6](https://www.walmart.com/ip/18381903439) **$29.99–$35.99** product pages: width **72 inches**, less than CLE body; do not select without manufacturer explicit fit confirmation.
+- [Target Mockins 200 × 75 × 60](https://www.target.com/p/-/A-89449044) **$24.99**, but **out of stock** currently; 200 length may be loose.
+
+**Cost comparison:** A temporary $25–$35 cover that is later kept costs less than 2 days of the posted $27/day garage, even without any refund. On the other hand, a loosely fitted/unlined cover could scratch the black paint and outweigh that saving. Don't install a random universal size in strong wind; avoid tarps/moving blankets.
+
+**Suggested store workflow:** Walmart app -> filter Pickup -> choose store -> inspect listing and actual size before traveling -> ask customer service about **return after several days of clean outdoor use** -> inspect packaging, buckles, lining -> install only on a clean/dry car if sizing permits -> keep all parts -> if unhappy, request a return consistent with stated eligibility. If no fitting cover at a retailer and storm threat is serious, choose short-term garage; otherwise leave uncovered.
+
+**Status:** No temporary purchase or return initiated. Original Supreme Shield remains ordered and delivery pending.
