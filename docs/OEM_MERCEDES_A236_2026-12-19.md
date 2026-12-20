@@ -40,3 +40,6 @@
 **Sources verified 2026-12-19:** official Mercedes-Benz OEM page and catalog, Mercedes-Benz Classic Stormproo OEM, MB OEM Parts USA, CarCover.com user checkout screenshot and the site's installation documentation.
 
 **Status:** research only; neither retailer nor dealer contacted; no order.
+
+## Excluded Mercedes OEM part — confirmed 2026-12-19
+User checked [ALUS6670304](https://mbparts.mbusa.com/oem-parts/mercedes-benz-car-cover-s-sedan-v222-alus6670304). Official page explicitly says **Car Cover — S Sedan/V222**, not CLE A236. MSRP $382, vehicle-specific fitment table not populated, and no concrete strap/material/lining info. **Reject; do not confuse with ALUS6670393 CLE Cab/A236**. This other-part page does not supply missing hardware/weather specifications for the CLE cover. [Mercedes current CLE Cab A236 part](https://mbparts.mbusa.com/oem-parts/smart-car-cover-cle-cab-a236-alus6670393) still requires a dealer's actual instructions/photos for two underbody buckles and paint-safe weatherproof materials.
