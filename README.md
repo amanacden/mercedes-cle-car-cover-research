@@ -33,6 +33,9 @@ See **[expanded retailer comparison and links](docs/EXPANDED_RETAILERS_2026-12-1
 
 See [checkout verification, alternatives and installation/warranty caveats](docs/CHECKOUT_DECISION_2026-12-19.md). More expensive Carnoisseur/Purfit covers offer extra tailored construction or straps but aren't proven better for the added price; used-cover return flexibility is not currently a purchase priority. **No order has been placed.**
 
+## U.S. retail competitor check — December 19, 2026
+**[See Walmart, Costco, AutoZone, Advance, O'Reilly, NAPA, Lowe's, Pep Boys/Midas results](docs/US_ONLY_RETAILERS_2026-12-19.md).** No currently verified U.S. product improves on the buyer's actual **$143.98 Supreme Shield Convertible checkout** while meeting exact soft-top fit, 2+ underbody buckle straps and breathable paint-safe four-season protection. Low-price Walmart/Lowe's models have unverified Cabriolet fit or strap routing; O'Reilly/AutoZone Budge 5LF3 is too narrow (60-in max vs CLE body ~73.3-in); Costco Stormshield is unavailable. CarCovers.com Platinum Shield costs $199.99 + optional $16.95 Gust Strap and doesn't include two confirmed underneath buckle straps.
+
 ## Start here
 1. [Master flowchart: sequential and parallel work](docs/FLOWCHART.md)
 2. [Execution plan / people and companies to contact](docs/EXECUTION_PLAN.md)
