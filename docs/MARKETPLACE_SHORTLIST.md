@@ -8,6 +8,27 @@
 - **Tier C: European imports and expensive tailored covers** only if marketplace selections fail essential gates.
 - **No automatic purchase approved**. A normal 30-day/holiday return is **not** proof of a full refund after 15+ days of outdoor usage.
 
+## New top Amazon candidate — EzyShade (user screenshot, 2026-12-19)
+
+Three visible sponsored Amazon results (12.2k shared ratings shown in screenshot): **sedan/car $57.71**, **SUV $66.21 (reject for CLE)**, **sedan/car $56.86**. The screenshot does **not show selectable size codes or ASINs**. Do not assume the cheapest variant fits.
+
+| Criterion | Current verified/claimed evidence | Decision |
+|---|---|---|
+| **Underbody buckles** | EzyShade says **front, middle, rear click-tight straps**; installation guides say all three fasten **underneath the car**; independent buyer review says front/back and center cross-car strap | **Strong documented feature; verify exact chosen variant** |
+| Rain/snow | Maker says waterproof and snowproof multilayer construction | **Manufacturer claim, not independent winter test** |
+| Heat/UV | Reflective aluminum composite with UV-protection claims | **Manufacturer claim** |
+| Scratch prevention | Cotton/soft underlayer reported; installation requires a clean, dry car | **Risk-reducing only; NOT scratch-proof** |
+| A236 Cabriolet fit | Size-chart-based "custom-like", not actual vehicle-bespoke. No verified chart entry specifically for **2024 CLE 300 Cabriolet A236** | **BLOCKER — obtain size code directly from EzyShade** |
+| Mirror pockets | A/S sizes have mirror pockets; C/T sizes may omit them | Choose based on manufacturer's exact fit response |
+| Amazon return after 15+ days outdoors | Not established; normal returns may deduct for use | **BLOCKER** |
+| Price | Screenshot $56.86/$57.71 for car variants, $66.21 for SUV. Third-party Amazon tracking lists B0CRVGFFCG black A3 **$56.86**, but screenshot ASIN attribution is **unverified**. Another EzyShade tracked parent B09BYZ6GC5 **$57.71** | Recheck exact SKU + checkout, coupon and delivery |
+
+**Seller fit question** to [EzyShade](https://www.ezyshade.us/pages/contact-us) / help@ezyshade.us: “What EXACT EzyShade size (A0–A7 or C1–C7) fits a **2024 Mercedes CLE 300 4MATIC Cabriolet A236** with fabric convertible roof, 4,850mm length, 1,861mm width, 1,424mm height? Please confirm mirror-pockets, no abrasive trim contact, 3 under-car buckles on that size, and Amazon ASIN matching your recommendation.” Also ask Amazon seller if **installed outdoors 15+ days** qualifies for 100% refund.
+
+**Useful URLs:** [Amazon EzyShade $57.71 ASIN candidate](https://www.amazon.com/dp/B09BYZ6GC5) · [Amazon EzyShade $56.86 A3 candidate](https://www.amazon.com/dp/B0CRVGFFCG) · [manufacturer model](https://www.ezyshade.us/products/car-cover) · [manufacturer fitting instructions](https://www.ezyshade.us/pages/instructions) · [third-party install manual](https://manuals.plus/asin/B09BYYYWYX)
+
+**Status: NEW #1 budget candidate if A236 sizing and return conditions pass.** Do **not** recommend ordering A3 solely on the screenshot or length.
+
 ## Costco candidates checked December 19, 2026
 
 | Costco cover | Costco link | USD price | All-weather / scratch safety | UNDERBODY buckled straps | CLE Cabriolet A236 fit | Stock / return caution |
