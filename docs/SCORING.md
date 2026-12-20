@@ -3,6 +3,9 @@
 ## Gate first, score second
 A high rating does NOT offset a failed hard gate. Reject or put **HOLD** if:
 - Not explicitly compatible with **2024 CLE 300 Cabriolet A236**.
+- **Fewer than two adjustable buckled straps physically crossing under the car, or no exact-SKU evidence of their route.** Elastic hems alone do not pass.
+- No credible exterior-rain/snow and freezing-weather, summer heat/UV or breathable moisture-management suitability.
+- No soft nonabrasive lining at black paint and fabric top, or exposed hardware rubbing paint.
 - Unsupported for outdoor soft-top use or unacceptable trapped moisture/wind abrasion risk.
 - No written merchant promise of a full refund after 15+ days of **actual outdoor use**, unless owner records a deliberate exception.
 - Physical parking rules render cover impractical.
@@ -13,9 +16,11 @@ A high rating does NOT offset a failed hard gate. Reject or put **HOLD** if:
 |---|---:|---|
 | Return certainty after 15+ days of real use | 30 | Binding written seller confirmation: full price + tax + original shipping + prepaid return, zero deductions |
 | Convertible-specific fit & top/paint compatibility | 25 | A236 pattern, safe mirror/roof coverage, soft nonabrasive inner surface, confirmed dimensions |
-| Weather protection / breathability / wind stability | 20 | Rain/snow and UV suitable, ventilation, well-secured straps, reliable workmanship |
+| Weather protection / breathability / wind stability | 20 | Documented 2+ underbody buckled straps, breathable rain/snow protection, winter cold + summer UV/heat suitability, reliable seams |
 | Net cost / expected ownership cost | 15 | Lower landed price with no hidden fees or excessive longevity tradeoff |
 | Delivery speed and dependable seller support | 10 | Clear ETA, credible support, useful warranty |
+
+**Scratch note:** no fabric is guaranteed scratch-proof. Require clean paint before install, soft liner, tight fit, and low movement; visible dirt plus wind can still mark black clearcoat.
 
 **Status:** all current candidates are **unapproved** against the strict return rule; do not assign them 90+ just for marketing claims.
 
