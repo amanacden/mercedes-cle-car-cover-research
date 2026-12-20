@@ -28,6 +28,11 @@ See **[expanded retailer comparison and links](docs/EXPANDED_RETAILERS_2026-12-1
 ## Top 5 to buy — December 19, 2026
 **Start here:** [Ranked buying shortlist with current USD listing prices and purchase blockers](docs/TOP_5_BUYING_SHORTLIST_2026-12-19.md). CarCover.com Supreme Shield HD has the strongest value/fit/after-use return combination; buyer pays return postage on change-of-mind. Purfit provides six underbody buckles but costs substantially more. The budget Walmart listing still lacks A236 fit and undercar buckle evidence.
 
+## Best verified checkout value — December 19, 2026
+**CarCover.com Supreme Shield HD for actual 2024 CLE300 Convertible 2-Door** was shown in the buyer's checkout at **$179.97**, with working **SAVE20** discount. Total **$147.58** including optional $4.50 shipping protection after coupon; **$143.98** if the optional protection is removed, before tax/final shipping address. This *supersedes* the $199.97 product-feed price as current buyer-specific convertible checkout evidence.
+
+See [checkout verification, alternatives and installation/warranty caveats](docs/CHECKOUT_DECISION_2026-12-19.md). More expensive Carnoisseur/Purfit covers offer extra tailored construction or straps but aren't proven better for the added price; used-cover return flexibility is not currently a purchase priority. **No order has been placed.**
+
 ## Start here
 1. [Master flowchart: sequential and parallel work](docs/FLOWCHART.md)
 2. [Execution plan / people and companies to contact](docs/EXECUTION_PLAN.md)
