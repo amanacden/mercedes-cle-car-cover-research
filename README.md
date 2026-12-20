@@ -42,6 +42,9 @@ See [checkout verification, alternatives and installation/warranty caveats](docs
 ## Final U.S. retailer challenge — December 19, 2026
 **[Walmart/Lowe's/Costco/AutoZone/Advance/CarCovers.com comparison with official CLE dimensions](docs/US_RETAILER_RECHECK_2026-12-19.md).** The strongest cheaper contender is **Lowe's Seal Skin C3 at $97.98**: 3 click-tight straps, PEVA, soft cotton and mirror pockets, but exact A236 Cabriolet fit and true underside buckle routing are still unverified. Walmart XtremeCoverPro is **$84.99** with 3 advertised straps, same unresolved A236 fit. **CarCover.com Supreme Shield at buyer-verified $143.98** remains better-evidenced and my top value recommendation; used-return policy is no longer a critical preference.
 
+## Ordered — Supreme Shield HD (reported 2026-12-19)
+User reports **ordered** CarCover.com Supreme Shield for 2024 CLE300 Convertible 2-Door. Exact charged total, tracking, carrier and arrival not reported; do not assume delivered or tested. [Temporary driveway and storm-week protection options](docs/WHILE_ORDER_SHIPS_2026-12-19.md), with indoor garages and posted rates. Follow up to inspect paint-safe lining, exact fit, and two buckle straps on arrival.
+
 ## Start here
 1. [Master flowchart: sequential and parallel work](docs/FLOWCHART.md)
 2. [Execution plan / people and companies to contact](docs/EXECUTION_PLAN.md)
