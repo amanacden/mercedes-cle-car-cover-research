@@ -12,7 +12,7 @@ _Last reviewed: 2026-11-01. All contacts below are **to-do**, not messages alrea
 - Optimize *total dollars at risk*, not only sticker price.
 
 ## Shopping channel preference (2026-12-19)
-1. **FIRST: Amazon and Walmart**, compare the exact ASIN/item ID, checkout USD price, stock to Jersey City, item reviews (not merely seller reviews), return policy and underbody strap diagrams.
+1. **FIRST: Amazon, Walmart, and Costco**, compare exact ASIN/item number, checkout USD price, stock to Jersey City, item-specific reviews, return policy, and underbody strap diagrams. For Costco, ask whether a made-to-fit Coverking purchase is a custom-item return exception.
 2. **SECOND: Manufacturer-direct**, including iCarCover if the same SKU is meaningfully cheaper direct or merchant can prove A236 Cabriolet pattern and the buckles.
 3. **THIRD: International/import and premium custom** only if marketplace options cannot pass safety and fit gates.
 4. Do **not** infer a full refund on 15+ days' outdoor use from a holiday return date or extended window; clarify whether an opened and used cover is returnable without deductions.
