@@ -1,6 +1,6 @@
 # Master decision flowchart — 2024 CLE 300 Cabriolet cover
 
-**As of:** 2026-11-01 · **Owner:** vehicle owner · **Goal:** buy an outdoor cover only if it clears fit, roof/paint safety and real returnability gates.
+**As of:** 2026-12-19 · **Owner:** vehicle owner · **Goal:** buy an outdoor cover only if it clears fit, roof/paint safety and real returnability gates.
 
 ## End-to-end flow: arrows show sequential dependencies; branches run in parallel
 
