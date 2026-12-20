@@ -16,7 +16,7 @@ Find the best-value **outdoor car cover** for a black 2024 Mercedes-Benz CLE 300
 - [Evidence-backed feature and product matrix](docs/FEATURE_REQUIREMENTS.md) (best starting point for purchase research).
 
 ## Preferred shopping channels — 2026-12-19
-**Search Amazon and Walmart FIRST.** Prefer listings with clear seller/return support, strong buyer reviews and the lowest **USD delivered price**. Manufacturer-direct and import options are backups if marketplace covers fail safety/fit/underbody-buckle gates or have materially worse value. Marketplace preference does **not** waive mandatory A236 Cabriolet fit, 2+ underbody buckle straps, four-season protection, soft paint-safe lining, or the existing used-return approval requirement.
+**Search Amazon, Walmart, and Costco FIRST.** Prefer listings with clear seller/return support, strong buyer reviews and the lowest **USD delivered price**. Manufacturer-direct and import options are backups if marketplace covers fail safety/fit/underbody-buckle gates or have materially worse value. Marketplace preference does **not** waive mandatory A236 Cabriolet fit, 2+ underbody buckle straps, four-season protection, soft paint-safe lining, or the existing used-return approval requirement.
 
 **Marketplace shortlist:** [Amazon + Walmart shopping comparison](docs/MARKETPLACE_SHORTLIST.md).
 
