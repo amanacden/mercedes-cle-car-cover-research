@@ -8,6 +8,16 @@
 - **Tier C: European imports and expensive tailored covers** only if marketplace selections fail essential gates.
 - **No automatic purchase approved**. A normal 30-day/holiday return is **not** proof of a full refund after 15+ days of outdoor usage.
 
+## Broadened retail scope — beyond marketplaces (2026-12-19)
+
+The user now allows **other websites** if Amazon has insufficient CLE Cabriolet choices. Compare Walmart, Amazon, Costco, CarCover.com, BestCovers, Shopforcovers, Purfit and other validated retailers **based on total value and hard feature gates, not store preference**.
+
+**Important new option:** [CarCover.com Supreme Shield 2024 CLE300 Convertible 2-Door](https://www.shop.carcover.com/products/supreme-shield-car-cover-for-mercedes-benz-cle300-2024-convertible-2-door). Its seller installation page explicitly describes front/rear straps buckled **underneath the car**; a full soft cotton lining, waterproof/vented weatherproof shell and **30-day real-used returns** are advertised. [Return policy](https://www.carcover.com/returns) specifically allows leaving the cover on for weeks and no restocking fee. **Customer pays return shipping for discretionary returns; vendor pays for fit error.** $179.97 featured selector sale; variant feed $199.97: verify final checkout before purchasing.
+
+**Budget first:** [Walmart XtremeCoverPro CLE cover](https://www.walmart.com/ip/15920553653) **$84.99**, soft dustproof cotton and three detachable straps + vents; manufacturer calls front/rear "under body elastic hems" but actual buckle routing and A236 Cabriolet fit remain unverified. [Walmart Solvanyrion CLE300 Cabriolet](https://www.walmart.com/ip/21428010569) **$75.90**, variant title fits Cabriolet but buckle straps and soft lining unverified.
+
+**All findings and secondary options:** [expanded retailer research](EXPANDED_RETAILERS_2026-12-19.md).
+
 ## EzyShade fit breakthrough — screenshot inspection, 2026-12-19
 
 **The provided Amazon screenshots are two different WRONG sizes for the CLE**: first **A4 ($57.71)** and second **A3 ($56.86)**. We inspected the Mercedes-Benz section of the size chart in the second screenshot; the literal row is **“CLE-Class | 2024–2026 | C4”**. The chart does not distinguish Coupe from Cabriolet, so it is a **manufacturer-recommended starting size, not A236 soft-top approval**.
