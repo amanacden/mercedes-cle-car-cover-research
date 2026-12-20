@@ -1,12 +1,26 @@
-# Amazon + Walmart first — marketplace shortlist
+# Amazon + Walmart + Costco first — marketplace shortlist
 
 **Updated:** 2026-12-19. **Car:** black 2024 Mercedes CLE 300 4MATIC **Cabriolet A236** with fabric roof, outdoors year-round in NJ.
 
 ## Ordering priority
-- **Tier A: Amazon and Walmart listings** with explicit convertible fit, 2+ adjustable **buckled straps passing underneath** the car, soft inner layer, rain/snow/heat/UV and venting, plus acceptable return terms; rank by **total delivered USD** cost.
+- **Tier A: Amazon, Walmart and Costco listings** with explicit convertible fit, 2+ adjustable **buckled straps passing underneath** the car, soft inner layer, rain/snow/heat/UV and venting, plus acceptable return terms; rank by **total delivered USD** cost.
 - **Tier B: direct manufacturer** only if safer/fits better or cheaper than retailer for the same exact SKU.
 - **Tier C: European imports and expensive tailored covers** only if marketplace selections fail essential gates.
 - **No automatic purchase approved**. A normal 30-day/holiday return is **not** proof of a full refund after 15+ days of outdoor usage.
+
+## Costco candidates checked December 19, 2026
+
+| Costco cover | Costco link | USD price | All-weather / scratch safety | UNDERBODY buckled straps | CLE Cabriolet A236 fit | Stock / return caution |
+|---|---|---:|---|---|---|---|
+| **Coverking Hybrid** item 1348315 | [Costco Hybrid](https://www.costco.com/p/-/100505096) | **$59.99** current Costco shopping result | 300D **water-resistant**, breathable, UV/sun protection; soft inner lining not proven | **Unknown: MUST confirm 2+ actual buckled belts passing beneath vehicle** | **Unknown**; Costco medium sizes 14.3–16.8 ft; A236 length ~15.9 ft, but this alone does NOT confirm roof/width fit | Online, delivery commonly 10–15 business days; Costco advertises warehouse returns but used/custom exception must be checked |
+| **Coverking Stormshield** item 1657631 | [Costco Stormshield](https://www.costco.com/p/-/coverking-stormshield-car-cover/100974059) | **$319.99** previous displayed price, **NOT live checkout price** | Manufacturer claims waterproof breathable fine microfiber, rain/snow/UV + gentle finish; **not proof of scratch-proof** | **Unknown**; no confirmation of 2+ under-car buckled belts | **Unknown** | Costco page says expected in stock soon / unavailable; used and custom returns not expressly guaranteed |
+| **Coverking XtremeWeave** item 892079 | [Costco XtremeWeave](https://www.costco.com/coverking-xtremeweave-custom-fit-car-cover.product.11066321.html) | **$179.99** archived displayed; not current checkout | 300-denier polyester, includes storage/security kit; winter waterproofing/lining unverified | **Unknown** | **Unknown** | Page says not available, estimated 6–8 weeks if ordered; custom return exception unclear |
+
+**Important Costco return caveat:** Costco product pages advertise that Costco.com products may be returned in warehouses. However, custom items made to personal specifications can be excluded under Costco membership return conditions. Obtain written Costco confirmation that the **exact Coverking car cover** can be installed outdoors for 15+ days and then returned for a full refund without fees. Don't substitute Coverking's separate direct-order policy for Costco's transaction policy; also don't assume Costco's standard satisfaction language overrides a custom-order exception.
+
+**Costco-specific seller contact:** Coverking Costco support **costcosupport@coverking.com**, **(800) 268-3754** for fitment/straps. Costco customer service separately for Costco refund/condition rules.
+
+**Research links:** [Costco Hybrid](https://www.costco.com/p/-/100505096) · [Costco Stormshield](https://www.costco.com/p/-/coverking-stormshield-car-cover/100974059) · [Costco XtremeWeave](https://www.costco.com/coverking-xtremeweave-custom-fit-car-cover.product.11066321.html) · [Costco membership terms](https://www.costco.com/wcsstore/CostcoUSBCCatalogAssetStore/feature-pages/info/member-benefits-costco-services-7_13.pdf#page=2) (older document; reconfirm current terms)
 
 ## Primary marketplace shortlist
 
