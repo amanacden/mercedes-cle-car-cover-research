@@ -43,3 +43,10 @@
 
 ## Excluded Mercedes OEM part — confirmed 2026-12-19
 User checked [ALUS6670304](https://mbparts.mbusa.com/oem-parts/mercedes-benz-car-cover-s-sedan-v222-alus6670304). Official page explicitly says **Car Cover — S Sedan/V222**, not CLE A236. MSRP $382, vehicle-specific fitment table not populated, and no concrete strap/material/lining info. **Reject; do not confuse with ALUS6670393 CLE Cab/A236**. This other-part page does not supply missing hardware/weather specifications for the CLE cover. [Mercedes current CLE Cab A236 part](https://mbparts.mbusa.com/oem-parts/smart-car-cover-cle-cab-a236-alus6670393) still requires a dealer's actual instructions/photos for two underbody buckles and paint-safe weatherproof materials.
+
+## Catalog filter discrepancy — owner report, 2026-12-19
+Owner confirms selecting their actual **2024 CLE300 Cabriolet** in Mercedes-Benz site's **vehicle model filter** shows the **S Sedan/V222 cover ALUS6670304**. This is **evidence of catalog-filter behavior, not reliable confirmation of part compatibility**. We rechecked both OEM product pages and both display **blank/no vehicle fitment entries**. Meanwhile the official car-cover category separately lists **CLE Cab/A236 ALUS6670393**. We cannot determine whether catalog tagging or incomplete fitment data causes the discrepancy. **Do not rely on model-filter result alone.** Obtain written dealer VIN/vehicle cross-check of ALUS6670393 vs ALUS6670304, plus actual photos of buckle straps, inner lining, weather suitability, and confirmed Cabriolet fit. Do not mark ALUS6670304 compatible simply because it appears in the filter.
+Source pages:
+- https://mbparts.mbusa.com/oem-parts/mercedes-benz-car-cover-s-sedan-v222-alus6670304
+- https://mbparts.mbusa.com/oem-parts/smart-car-cover-cle-cab-a236-alus6670393
+- https://mbparts.mbusa.com/car-covers/2014?page=6
