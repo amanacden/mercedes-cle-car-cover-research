@@ -11,6 +11,13 @@ _Last reviewed: 2026-11-01. All contacts below are **to-do**, not messages alrea
 - **Return preference: full refund after at least 15 days of installed outdoor use, even if simply dissatisfied**, with no restocking, shipping or repackaging fees. Ask whether original tax and shipping are refunded too.
 - Optimize *total dollars at risk*, not only sticker price.
 
+## Shopping channel preference (2026-12-19)
+1. **FIRST: Amazon and Walmart**, compare the exact ASIN/item ID, checkout USD price, stock to Jersey City, item reviews (not merely seller reviews), return policy and underbody strap diagrams.
+2. **SECOND: Manufacturer-direct**, including iCarCover if the same SKU is meaningfully cheaper direct or merchant can prove A236 Cabriolet pattern and the buckles.
+3. **THIRD: International/import and premium custom** only if marketplace options cannot pass safety and fit gates.
+4. Do **not** infer a full refund on 15+ days' outdoor use from a holiday return date or extended window; clarify whether an opened and used cover is returnable without deductions.
+5. [Marketplace shortlist and proof status](MARKETPLACE_SHORTLIST.md).
+
 ## Who to reach out to, and when
 
 | Priority | Party | Purpose | Action / channel | Parallel? | Pass evidence |
