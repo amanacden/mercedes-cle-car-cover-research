@@ -7,6 +7,14 @@ Find the best-value **outdoor car cover** for a black 2024 Mercedes-Benz CLE 300
 
 **Hard preference:** seller must explicitly confirm that an outdoor-fitted/tested cover can be returned for a **full refund**, for any reason, after at least **15 days**, including zero restocking fee and no hidden return shipping. A 30-day *unused* return policy does **not** satisfy this requirement.
 
+## New mandatory buying gates — 2026-12-19
+- **At least two adjustable underbody tie-down straps with buckles** (not elastic hems alone) to resist wind; confirm strap placement and that hardware stays off the paint.
+- **Four-season outdoor rating** for rain, snow/ice and freezing weather plus heat/UV; prioritize breathability and seam construction.
+- **Scratch-risk reduction:** soft fleece/cotton-like inner lining, Cabriolet-specific fit and stable anchoring. No cover is 100% scratch-proof when dust is trapped and fabric shifts in wind.
+- **A236 Cabriolet fit**; no Coupe-only or generic CLE listing without seller confirmation.
+- Existing **15+ days of actual outdoor use with full-refund** preference remains a separate approval gate.
+- [Evidence-backed feature and product matrix](docs/FEATURE_REQUIREMENTS.md) (best starting point for purchase research).
+
 ## Start here
 1. [Master flowchart: sequential and parallel work](docs/FLOWCHART.md)
 2. [Execution plan / people and companies to contact](docs/EXECUTION_PLAN.md)
