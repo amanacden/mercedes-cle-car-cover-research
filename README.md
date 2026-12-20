@@ -25,6 +25,9 @@ After broadening beyond Amazon/Walmart/Costco, the **CarCover.com Supreme Shield
 
 See **[expanded retailer comparison and links](docs/EXPANDED_RETAILERS_2026-12-19.md)**.
 
+## Top 5 to buy — December 19, 2026
+**Start here:** [Ranked buying shortlist with current USD listing prices and purchase blockers](docs/TOP_5_BUYING_SHORTLIST_2026-12-19.md). CarCover.com Supreme Shield HD has the strongest value/fit/after-use return combination; buyer pays return postage on change-of-mind. Purfit provides six underbody buckles but costs substantially more. The budget Walmart listing still lacks A236 fit and undercar buckle evidence.
+
 ## Start here
 1. [Master flowchart: sequential and parallel work](docs/FLOWCHART.md)
 2. [Execution plan / people and companies to contact](docs/EXECUTION_PLAN.md)
