@@ -8,6 +8,23 @@
 - **Tier C: European imports and expensive tailored covers** only if marketplace selections fail essential gates.
 - **No automatic purchase approved**. A normal 30-day/holiday return is **not** proof of a full refund after 15+ days of outdoor usage.
 
+## EzyShade fit breakthrough — screenshot inspection, 2026-12-19
+
+**The provided Amazon screenshots are two different WRONG sizes for the CLE**: first **A4 ($57.71)** and second **A3 ($56.86)**. We inspected the Mercedes-Benz section of the size chart in the second screenshot; the literal row is **“CLE-Class | 2024–2026 | C4”**. The chart does not distinguish Coupe from Cabriolet, so it is a **manufacturer-recommended starting size, not A236 soft-top approval**.
+
+| Amazon variant | Link | Price evidence | Size | Action |
+|---|---|---|---|---|
+| Reflective A4 shown by user | [ASIN B09BYZ6GC5](https://www.amazon.com/dp/B09BYZ6GC5) | **$57.71** user checkout screenshot 12/19 | **A4 — wrong** | REJECT for CLE until EzyShade specifically overrides its chart |
+| Reflective A3 shown by user | [ASIN B0CRVGFFCG](https://www.amazon.com/dp/B0CRVGFFCG) | **$56.86** user checkout screenshot 12/19 | **A3 — wrong** | REJECT for CLE until EzyShade specifically overrides its chart |
+| **EzyShade Sports Cover reflective C4** | [ASIN B0BQ6HBLKV](https://www.amazon.com/dp/B0BQ6HBLKV) | **$63.66** last *historical* tracker observation Aug/Sep 2026; NOT live quote | **C4 — size chart match** | **TOP Amazon option; confirm actual A236 Cabriolet roof/mirror geometry and Amazon cart price** |
+| **EzyShade Sports Cover black C4** | [ASIN B0CRVCTT6Z](https://www.amazon.com/dp/B0CRVCTT6Z) | **TBD** | **C4 — size chart match** | Compare to reflective C4, confirm A236 fit |
+
+**Key C-series difference from EzyShade's own site:** C-size covers **do not have side-mirror pockets**. That may affect tight contact with mirrors/paint; ask EzyShade whether C4 works for the **2024 CLE 300 4MATIC CABRIOLET A236** (fabric roof), what happens at mirrors, and whether all three buckled undercar straps are included in C4. It lists aluminum/cotton/PEVA multilayer fabric and claims waterproofing, UV protection and strap retention, but **not literal scratch-proof protection**.
+
+User screenshots show seller **HarveyFrances**, shipped by **Amazon**, Prime two-day delivery, and **“FREE refund/replacement until Jan 31, 2027”** for A3/A4. This does **not** establish the same offer on C4 or approval for a fully installed outdoor-used return. Screenshot listing reviews are aggregated across product variations, not necessarily C4 reviews.
+
+Sources: [EzyShade C4 official](https://www.ezyshade.us/products/ezyshade-10-layer-waterproof-sports-car-cover-see-vehicle-size-chart-for-accurate-fit-all-weather-full-outdoor-covers-corvette-mustang-trans-am-classic-cars-sun-snow-rain-size-c4-see-size-chart) · [EzyShade chart-based product range](https://www.ezyshade.us/products/car-cover) · [reflective C4 ASIN and historical price](https://pricehistory.app/p/ezyshade-10-layer-waterproof-sports-car-cover-vOWxJy2h) · [black C4 ASIN](https://tiendamia.com.uy/p/amz/b0crvctt6z/ezyshade-sports-car-cover-waterproof-all-weather-see-size-chart-black).
+
 ## New top Amazon candidate — EzyShade (user screenshot, 2026-12-19)
 
 Three visible sponsored Amazon results (12.2k shared ratings shown in screenshot): **sedan/car $57.71**, **SUV $66.21 (reject for CLE)**, **sedan/car $56.86**. The screenshot does **not show selectable size codes or ASINs**. Do not assume the cheapest variant fits.
@@ -27,7 +44,7 @@ Three visible sponsored Amazon results (12.2k shared ratings shown in screenshot
 
 **Useful URLs:** [Amazon EzyShade $57.71 ASIN candidate](https://www.amazon.com/dp/B09BYZ6GC5) · [Amazon EzyShade $56.86 A3 candidate](https://www.amazon.com/dp/B0CRVGFFCG) · [manufacturer model](https://www.ezyshade.us/products/car-cover) · [manufacturer fitting instructions](https://www.ezyshade.us/pages/instructions) · [third-party install manual](https://manuals.plus/asin/B09BYYYWYX)
 
-**Status: NEW #1 budget candidate if A236 sizing and return conditions pass.** Do **not** recommend ordering A3 solely on the screenshot or length.
+**Superseded 2026-12-19:** A3/A4 from screenshot are not the chart's CLE size. Prioritize **C4** variants and confirm A236-specific fit/return. Do **not** recommend ordering A3 solely on the screenshot or length.
 
 ## Costco candidates checked December 19, 2026
 
