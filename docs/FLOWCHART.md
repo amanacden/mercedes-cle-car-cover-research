@@ -21,15 +21,15 @@ flowchart LR
   subgraph P2["Parallel 2 — Fit and top safety"]
     direction TB
     F1[Ask each maker: exact A236 Cabriolet pattern? NOT C236 Coupe]
-    F2[Ask about fabric soft-top contact, paint liner, mirror pockets, straps and trim]
+    F2[Verify soft liner and buckles. Require 2+ straps crossing UNDER car, not elastic hem]
     F3[Confirm roof closed, AIRCAP stowed; measurement & fit photos]
     F1 --> F2 --> F3
   end
 
   subgraph P3["Parallel 3 — Quality and protection"]
     direction TB
-    Q1[Compare abrasion risk, breathability, water resistance, UV protection]
-    Q2[Check wind retention, winter suitability, drying and cleaning instructions]
+    Q1[Require rain snow freezing cold summer heat UV resistance and breathable seams]
+    Q2[Get underbody strap routing photo, inspect hardware clearance and cleaning instructions]
     Q3[Read independent owner reviews; flag generic rating claims]
     Q1 --> Q2 --> Q3
   end
@@ -64,7 +64,7 @@ flowchart LR
 
   G -- No --> HOLD[Pending: log unanswered questions and follow up; do not purchase]
   HOLD --> G
-  G -- Yes --> H{A236 fit, exterior safety and parking permission confirmed?}
+  G -- Yes --> H{A236 fit, 2+ underbody buckle straps, soft liner, four-season safety and parking confirmed?}
   H -- No --> X[Reject cover or resolve fit/parking blocker]
   X --> S
   H -- Yes --> I{Seller explicitly allows 15+ days REAL use and FULL refund without deductions?}
