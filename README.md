@@ -20,6 +20,11 @@ Find the best-value **outdoor car cover** for a black 2024 Mercedes-Benz CLE 300
 
 **Marketplace shortlist:** [Amazon + Walmart shopping comparison](docs/MARKETPLACE_SHORTLIST.md).
 
+## Expanded cross-retailer comparison — 2026-12-19
+After broadening beyond Amazon/Walmart/Costco, the **CarCover.com Supreme Shield HD 2024 CLE300 Convertible** emerged as the best *documented* combination of exact Convertible listing, two under-car buckle straps, waterproof/breathable soft lining, and explicit outdoor-used returns. **Exception:** standard change-of-mind return freight is buyer-paid; still not strictly approved under prior zero-cost return gate. Current price shown on main selector **$179.97** (separate product feed $199.97); final variant checkout must be verified. Budget alternative **Walmart XtremeCoverPro $84.99**, but A236 body style and underbody buckle proof remain unresolved.
+
+See **[expanded retailer comparison and links](docs/EXPANDED_RETAILERS_2026-12-19.md)**.
+
 ## Start here
 1. [Master flowchart: sequential and parallel work](docs/FLOWCHART.md)
 2. [Execution plan / people and companies to contact](docs/EXECUTION_PLAN.md)
