@@ -39,6 +39,9 @@ See [checkout verification, alternatives and installation/warranty caveats](docs
 ## New OEM Mercedes-Benz A236 option — December 19, 2026
 **[Mercedes current OEM ALUS6670393](https://mbparts.mbusa.com/oem-parts/smart-car-cover-cle-cab-a236-alus6670393)** is explicitly for **CLE Cabriolet A236** and listed at **$212.86** in dealer parts catalog. It supersedes **Q6670217**, labeled *Stormproof* (dealer $257.40). **Missing critical details:** number of actual buckled underbody straps, soft lining, rain/snow and UV suitability on the **new** part. These could justify paying approximately $69 over the user's verified **$143.98** Supreme Shield deal, if better fit and weather durability are demonstrated. **[Specific checks to obtain and OEM vs Supreme comparison](docs/OEM_MERCEDES_A236_2026-12-19.md)**. No purchase or seller contact recorded.
 
+## Final U.S. retailer challenge — December 19, 2026
+**[Walmart/Lowe's/Costco/AutoZone/Advance/CarCovers.com comparison with official CLE dimensions](docs/US_RETAILER_RECHECK_2026-12-19.md).** The strongest cheaper contender is **Lowe's Seal Skin C3 at $97.98**: 3 click-tight straps, PEVA, soft cotton and mirror pockets, but exact A236 Cabriolet fit and true underside buckle routing are still unverified. Walmart XtremeCoverPro is **$84.99** with 3 advertised straps, same unresolved A236 fit. **CarCover.com Supreme Shield at buyer-verified $143.98** remains better-evidenced and my top value recommendation; used-return policy is no longer a critical preference.
+
 ## Start here
 1. [Master flowchart: sequential and parallel work](docs/FLOWCHART.md)
 2. [Execution plan / people and companies to contact](docs/EXECUTION_PLAN.md)
