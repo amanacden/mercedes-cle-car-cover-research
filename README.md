@@ -36,6 +36,9 @@ See [checkout verification, alternatives and installation/warranty caveats](docs
 ## U.S. retail competitor check — December 19, 2026
 **[See Walmart, Costco, AutoZone, Advance, O'Reilly, NAPA, Lowe's, Pep Boys/Midas results](docs/US_ONLY_RETAILERS_2026-12-19.md).** No currently verified U.S. product improves on the buyer's actual **$143.98 Supreme Shield Convertible checkout** while meeting exact soft-top fit, 2+ underbody buckle straps and breathable paint-safe four-season protection. Low-price Walmart/Lowe's models have unverified Cabriolet fit or strap routing; O'Reilly/AutoZone Budge 5LF3 is too narrow (60-in max vs CLE body ~73.3-in); Costco Stormshield is unavailable. CarCovers.com Platinum Shield costs $199.99 + optional $16.95 Gust Strap and doesn't include two confirmed underneath buckle straps.
 
+## New OEM Mercedes-Benz A236 option — December 19, 2026
+**[Mercedes current OEM ALUS6670393](https://mbparts.mbusa.com/oem-parts/smart-car-cover-cle-cab-a236-alus6670393)** is explicitly for **CLE Cabriolet A236** and listed at **$212.86** in dealer parts catalog. It supersedes **Q6670217**, labeled *Stormproof* (dealer $257.40). **Missing critical details:** number of actual buckled underbody straps, soft lining, rain/snow and UV suitability on the **new** part. These could justify paying approximately $69 over the user's verified **$143.98** Supreme Shield deal, if better fit and weather durability are demonstrated. **[Specific checks to obtain and OEM vs Supreme comparison](docs/OEM_MERCEDES_A236_2026-12-19.md)**. No purchase or seller contact recorded.
+
 ## Start here
 1. [Master flowchart: sequential and parallel work](docs/FLOWCHART.md)
 2. [Execution plan / people and companies to contact](docs/EXECUTION_PLAN.md)
